@@ -79,3 +79,29 @@ double priceWithVat = productPrice * (1 + VatRate);
 
 Console.WriteLine($"Учебное заведение: {CollegeName}");
 Console.WriteLine($"Цена без НДС: {productPrice}, с НДС ({VatRate:P0}): {priceWithVat}");
+
+// --- Самостоятельное задание 1: Финансовый мини-расчёт ---
+Console.WriteLine();
+Console.WriteLine("Финансовый мини-расчёт");
+
+const int MonthsInSemester = 4;
+int scholarship = 2500;
+int monthlyExpenses = 1800;
+
+int monthlySavings = scholarship - monthlyExpenses;
+int semesterSavings = monthlySavings * MonthsInSemester;
+
+Console.WriteLine($"Остаток за месяц: {monthlySavings} руб.");
+Console.WriteLine($"Накопления за семестр ({MonthsInSemester} мес.): {semesterSavings} руб.");
+
+// --- Самостоятельное задание 3: Остаток от деления ---
+Console.WriteLine();
+Console.WriteLine("Расчёт полных занятий и остатка минут");
+
+int totalMinutes = 500;
+int minutesPerLesson = 45;
+
+int fullLessons = totalMinutes / minutesPerLesson;
+int remainingMinutes = totalMinutes % minutesPerLesson;
+
+Console.WriteLine($"{totalMinutes} минут = {fullLessons} полных занятий + {remainingMinutes} минут.");
